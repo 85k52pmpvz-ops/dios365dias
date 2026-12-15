@@ -8,6 +8,10 @@
     <description><![CDATA[Cada mañana, un versículo de la Biblia para empezar el día con Dios: versículo del día, mensaje motivador, reflexión, oración, lectura bíblica y una dedicatoria para que tengas un buen día. Dios contigo, todos los días del año.]]></description>
     <itunes:summary><![CDATA[Cada mañana, un versículo de la Biblia para empezar el día con Dios: versículo del día, mensaje motivador, reflexión, oración, lectura bíblica y una dedicatoria para que tengas un buen día. Dios contigo, todos los días del año.]]></itunes:summary>
     <itunes:author>Dios 365 días</itunes:author>
+    <itunes:owner>
+      <itunes:name>Dios 365 días</itunes:name>
+      <itunes:email>dios365dice@gmail.com</itunes:email>
+    </itunes:owner>
     <itunes:image href="https://85k52pmpvz-ops.github.io/dios365dias/portada.jpg"/>
     <image><url>https://85k52pmpvz-ops.github.io/dios365dias/portada.jpg</url><title>Dios 365 días</title><link>https://85k52pmpvz-ops.github.io/dios365dias/</link></image>
     <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
