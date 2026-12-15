@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Dios 365 días</title>
+    <link>https://85k52pmpvz-ops.github.io/dios365dias/</link>
+    <atom:link href="https://85k52pmpvz-ops.github.io/dios365dias/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es</language>
+    <description><![CDATA[Cada mañana, un versículo de la Biblia para empezar el día con Dios: versículo del día, mensaje motivador, reflexión, oración, lectura bíblica y una dedicatoria para que tengas un buen día. Dios contigo, todos los días del año.]]></description>
+    <itunes:summary><![CDATA[Cada mañana, un versículo de la Biblia para empezar el día con Dios: versículo del día, mensaje motivador, reflexión, oración, lectura bíblica y una dedicatoria para que tengas un buen día. Dios contigo, todos los días del año.]]></itunes:summary>
+    <itunes:author>Dios 365 días</itunes:author>
+    <itunes:image href="https://85k52pmpvz-ops.github.io/dios365dias/portada.jpg"/>
+    <image><url>https://85k52pmpvz-ops.github.io/dios365dias/portada.jpg</url><title>Dios 365 días</title><link>https://85k52pmpvz-ops.github.io/dios365dias/</link></image>
+    <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>No temas, yo estoy contigo · Isaías 41:10</title>
+      <description><![CDATA[No temas, yo estoy contigo · Isaías 41:10<br>
+<br>
+«No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.» (Isaías 41:10)<br>
+<br>
+Empieza tu día con la Palabra de Dios. En el episodio de hoy, 15 de diciembre de 2026:<br>
+• Versículo del día: Isaías 41:10<br>
+• Mensaje motivador<br>
+• Reflexión<br>
+• Oración<br>
+• Lectura: Salmo 23<br>
+• Dedicatoria para que tengas un buen día<br>
+<br>
+Un nuevo episodio cada mañana. Síguenos para no perderte ninguno.<br>
+Dios 365 días: Dios contigo, todos los días del año.<br>
+<br>
+Texto bíblico: Reina-Valera 1909 (dominio público).]]></description>
+      <itunes:summary><![CDATA[No temas, yo estoy contigo · Isaías 41:10<br>
+<br>
+«No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.» (Isaías 41:10)<br>
+<br>
+Empieza tu día con la Palabra de Dios. En el episodio de hoy, 15 de diciembre de 2026:<br>
+• Versículo del día: Isaías 41:10<br>
+• Mensaje motivador<br>
+• Reflexión<br>
+• Oración<br>
+• Lectura: Salmo 23<br>
+• Dedicatoria para que tengas un buen día<br>
+<br>
+Un nuevo episodio cada mañana. Síguenos para no perderte ninguno.<br>
+Dios 365 días: Dios contigo, todos los días del año.<br>
+<br>
+Texto bíblico: Reina-Valera 1909 (dominio público).]]></itunes:summary>
+      <enclosure url="https://85k52pmpvz-ops.github.io/dios365dias/audio/dios365dias-2026-12-15.mp3" length="1802888" type="audio/mpeg"/>
+      <guid isPermaLink="false">dios365dias-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>02:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://85k52pmpvz-ops.github.io/dios365dias/portada.jpg"/>
+    </item>
+  </channel>
+</rss>
